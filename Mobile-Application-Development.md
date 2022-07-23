@@ -29,6 +29,7 @@ Regardless of the kind of project, the mobile application development process co
 
 ### Different Kinds of Mobile Applications and Programming Languages
 Just like desktop software, mobile apps are developed and designed using the wide range of frameworks and programming languages. The two most popular operating systems at present are: iOS and Android. These operating systems have done excellent job of standardizing the kind of mobile application development. Here are some different types of mobile application:
+
 **Native Applications**
 These are applications that are developed for a specific platform either for iOS or Android are called native applications. It uses programming languages and software development tools that work well for the chosen operating systems. The applications developed for iOS uses Objective-C and Xcode. On the other hand, the native Android applications development is done using Eclipse and Java. The foremost reason why developers prefer developing native applications is because of their ability to use the device to the fullest potential. Considering the increasing usage of smart home and wearable devices, the developers have started creating unique applications. The applications are being developed by integrating things like Internet of Things sensors, wearables, and smart screens for delivering great personalized experiences. The development of mobile applications for each platform can be a costly and time-consuming process and this surely doesn't work for small businesses.
 
@@ -39,5 +40,5 @@ The Hybrid Applications are the ones that require the creation of a container de
 These are the applications that are developed with the near-universal norms of web technologies such as JavaScript, HTML5, and CSS. The developers use a write-once-run-anywhere approach to develop HTML5 mobile applications. The applications developed with this framework are compatible to perform on different platforms. This only requires minimal changes for ensuring the complete functionality of Mobile applications on the different operating systems. HTML5 apps are also capable of sending trigger interactions and desktop notifications using email and other avenues. There is no need to discount the usability of web applications. The users are more likely to be inclined towards using the native app. According to the study from Oracle, the millennials prefer spending 90% of their mobile time in apps and only 10% prefer to invest in web browsers.
 
 
-Read more about services: https://github.com/qdexitech/onlinemarketing/wiki/Qdexi-Technology
+[Qdexi Technology](https://github.com/qdexitech/onlinemarketing/wiki/Qdexi-Technology) is one-stop destination for those who are looking forward to get best mobile app development solutions from experts. For more details visit the website today!
 
