@@ -13,7 +13,7 @@ There are two interlinked core elements of a mobile application and these are as
 2) The “Back-End” services that supports the front-end of mobile.
 
 ### The Mobile Application Development Lifecycle
-Regardless of the kind of project, the mobile application development process comprises of six major steps: 
+Regardless of the kind of project, the [mobile application development service](https://www.qdexitechnology.com/mobile-application-development-service/) process comprises of six major steps: 
 
 **Idea**: The first step is about brainstorming the application ideas. It is always better to put some research into finding answers to a few questions. What is the purpose of this app? Who is the target audience? Why and which features are important? How similar your application is to the competitors.
 
