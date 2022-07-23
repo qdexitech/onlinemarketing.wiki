@@ -14,11 +14,17 @@ There are two interlinked core elements of a mobile application and these are as
 
 ### The Mobile Application Development Lifecycle
 Regardless of the kind of project, the mobile application development process comprises of six major steps: 
+
 **Idea**: The first step is about brainstorming the application ideas. It is always better to put some research into finding answers to a few questions. What is the purpose of this app? Who is the target audience? Why and which features are important? How similar your application is to the competitors.
+
 **Design**: The second step is about designing the user interface (UI) and user experience (UX) for effective navigation of the user through the app. This should be easy to follow.
+
 **Development**: This is the stage that involves writing codes for the app and after that preliminary testing begins.
+
 **Testing**: By testing the application, the quality of the app is determined. Any malfunctions and errors can be improved.
+
 **Launch**: After finding the application app free from the bugs, it can be ready for the launch on different marketplaces such as Apple App Store and Google Play.
+
 **Marketing**: The last step is about creating the marketing strategy to promote your applications so that users can download your application for usage. 
 
 ### Different Kinds of Mobile Applications and Programming Languages
