@@ -1,6 +1,6 @@
   Game Development can be defined as the art of designing games and working on its development, design, and launch. It often includes concept creation, plan, development, inspection, and launch. When it comes to game creation it is critical to think about the mechanics of the game, player engagement, rewards, and design of the levels. A game developer can also be a programmer, a reliable designer, an illustrator, a creator, or they also play many other roles open in the web development industry.F
 
-Game Development projects are often initiated by a large [Game Devlopment](https://www.qdexitechnology.com/)Studio but now with the vast availability of the technology the single individual can also handle the development of the game. These projects can be handled on both the small as well as large levels as required. This is just about letting players engage and interact with game content. It is also important to manipulate the different elements of the game. This is what we call a ‘game’.
+Game Development projects are often initiated by a large [Game Devlopment](https://www.qdexitechnology.com/) Studio but now with the vast availability of the technology the single individual can also handle the development of the game. These projects can be handled on both the small as well as large levels as required. This is just about letting players engage and interact with game content. It is also important to manipulate the different elements of the game. This is what we call a ‘game’.
 
 ## How Game Developers Manage The Over All Game Creation Process?
 
